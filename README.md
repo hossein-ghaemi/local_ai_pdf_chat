@@ -65,11 +65,6 @@ ollama pull qwen3.5
 
 1. Clone the repository
 
-```bash
-git clone https://github.com/<your-username>/chat-with-pdf-local-ai.git
-cd chat-with-pdf-local-ai
-```
-
 2. Create a virtual environment (recommended)
 
 ```bash
