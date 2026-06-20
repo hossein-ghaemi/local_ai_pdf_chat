@@ -118,12 +118,6 @@ Then open the app in your browser (Streamlit will give you the local URL, usuall
 
 ---
 
-## 📜 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
----
-
 ## 🙋 About
 
 Built as a hands-on project while learning RAG pipelines and LangChain as part of my transition into Data Science / AI.
